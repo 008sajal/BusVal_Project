@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="60" y1="40" x2="590" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF5CA8" stop-opacity="0.22"/>
+      <stop offset="0.45" stop-color="#7C5CFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#2EE5FF" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="body" x1="220" y1="120" x2="420" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF5CA8"/>
+      <stop offset="0.55" stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#2EE5FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="34" y="26" width="572" height="368" rx="28" fill="url(#bg)"/>
+  <rect x="34" y="26" width="572" height="368" rx="28" stroke="white" stroke-opacity="0.16"/>
+
+  <circle cx="320" cy="210" r="120" fill="url(#body)"/>
+  <circle cx="320" cy="210" r="120" stroke="white" stroke-opacity="0.18"/>
+
+  <ellipse cx="270" cy="195" rx="18" ry="24" fill="#071027" fill-opacity="0.92"/>
+  <ellipse cx="370" cy="195" rx="18" ry="24" fill="#071027" fill-opacity="0.92"/>
+
+  <path d="M275 255c18 18 37 27 45 27s27-9 45-27" stroke="#071027" stroke-width="10" stroke-linecap="round"/>
+
+  <path d="M216 138c-22-18-44-18-66 0" stroke="white" stroke-opacity="0.28" stroke-width="10" stroke-linecap="round"/>
+  <path d="M490 138c-22-18-44-18-66 0" stroke="white" stroke-opacity="0.28" stroke-width="10" stroke-linecap="round"/>
+
+  <path d="M218 308c-34 10-62 30-84 58" stroke="white" stroke-opacity="0.18" stroke-width="10" stroke-linecap="round"/>
+  <path d="M422 308c34 10 62 30 84 58" stroke="white" stroke-opacity="0.18" stroke-width="10" stroke-linecap="round"/>
+
+  <circle cx="146" cy="90" r="8" fill="#2EE5FF" fill-opacity="0.6"/>
+  <circle cx="510" cy="78" r="6" fill="#FF5CA8" fill-opacity="0.55"/>
+  <circle cx="560" cy="290" r="10" fill="#7C5CFF" fill-opacity="0.45"/>
+  <circle cx="92" cy="270" r="10" fill="#2EE5FF" fill-opacity="0.45"/>
+</svg>

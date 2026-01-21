@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>For Kids — My One Special Friend</title>
+    <meta
+      name="description"
+      content="A bright, playful preview of learning with your own magical friend: characters talking, mini-games, stories, and puzzles."
+    />
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <canvas class="bg-canvas" id="bg" aria-hidden="true"></canvas>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="My One Special Friend">
+          <img class="brand-mark" src="assets/logo.svg" alt="" width="28" height="28" />
+          <span class="brand-name">My One Special Friend</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="nav-toggle-bars" aria-hidden="true"></span>
+          </button>
+
+          <div class="nav-links" id="nav-links" data-nav-links>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="for-kids.html" aria-current="page">For Kids</a>
+            <a href="for-parents.html">For Parents</a>
+            <a href="about.html">About</a>
+            <a class="btn btn-small" href="cta.html">Create Your Friend</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero hero-small kids-hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Hey kids!</p>
+            <h1>Meet your learning buddy</h1>
+            <p class="lead">
+              You choose a character and a world. Your friend talks to you, plays games with you, and helps you learn.
+            </p>
+            <div class="cta-row">
+              <a class="btn" href="cta.html">Create Your Friend</a>
+              <a class="btn btn-ghost" href="index.html#how">Play the demo</a>
+            </div>
+
+            <div class="kids-bubbles" aria-label="Example character talk">
+              <div class="bubble bubble-left">
+                <p class="bubble-title">Dragon</p>
+                <p class="bubble-text">Ready for a math quest?</p>
+              </div>
+              <div class="bubble bubble-right">
+                <p class="bubble-title">You</p>
+                <p class="bubble-text">Yes! Give me a challenge.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card" role="img" aria-label="Cute character illustration">
+            <div class="hero-card-inner">
+              <div class="hero-visual">
+                <img src="assets/character.svg" alt="" width="520" height="380" />
+              </div>
+              <p class="hero-caption">Your world. Your rules. Your adventure.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>What you can do</h2>
+            <p>Learning with your friend feels like playing.</p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card">
+              <h3>Characters talking</h3>
+              <p>Your friend chats like a real character: funny, brave, gentle—whatever you choose.</p>
+            </article>
+            <article class="card">
+              <h3>Mini-games</h3>
+              <p>Quick games for math, reading, science, and history. Short, fun, and satisfying.</p>
+            </article>
+            <article class="card">
+              <h3>Reading stories</h3>
+              <p>Learn new words, practice reading, and hear stories that match your world.</p>
+            </article>
+            <article class="card">
+              <h3>Puzzles & quests</h3>
+              <p>Unlock new places and items by solving puzzles with your friend.</p>
+            </article>
+          </div>
+
+          <div class="card" style="margin-top: 14px">
+            <h3>Try these story teachers</h3>
+            <p class="muted">Pick one on the homepage demo and start a mini-lesson.</p>
+            <div class="preset-grid" style="margin-top: 12px">
+              <a class="preset-card" href="index.html#how">
+                <span class="preset-emoji" aria-hidden="true">D</span>
+                <span class="preset-name">Dragon</span>
+                <span class="preset-sub">Math quests</span>
+              </a>
+              <a class="preset-card" href="index.html#how">
+                <span class="preset-emoji" aria-hidden="true">P</span>
+                <span class="preset-name">Pirate</span>
+                <span class="preset-sub">History treasure maps</span>
+              </a>
+              <a class="preset-card" href="index.html#how">
+                <span class="preset-emoji" aria-hidden="true">C</span>
+                <span class="preset-name">Magical Cat</span>
+                <span class="preset-sub">Reading spells</span>
+              </a>
+              <a class="preset-card" href="index.html#how">
+                <span class="preset-emoji" aria-hidden="true">R</span>
+                <span class="preset-name">Space Robot</span>
+                <span class="preset-sub">Science missions</span>
+              </a>
+            </div>
+          </div>
+
+          <footer class="footer" style="margin-top: 22px">
+            <p>© <span id="year"></span> My One Special Friend</p>
+            <div class="footer-links">
+              <a href="index.html">Home</a>
+              <a href="for-parents.html">For Parents</a>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="background.js"></script>
+    <script src="waitlist-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

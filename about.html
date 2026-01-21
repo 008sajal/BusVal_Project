@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — My One Special Friend</title>
+    <meta
+      name="description"
+      content="We all had a special imaginary friend as kids. We’re bringing that back using AI to help children love learning."
+    />
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <canvas class="bg-canvas" id="bg" aria-hidden="true"></canvas>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="My One Special Friend">
+          <img class="brand-mark" src="assets/logo.svg" alt="" width="28" height="28" />
+          <span class="brand-name">My One Special Friend</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="nav-toggle-bars" aria-hidden="true"></span>
+          </button>
+
+          <div class="nav-links" id="nav-links" data-nav-links>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="for-kids.html">For Kids</a>
+            <a href="for-parents.html">For Parents</a>
+            <a href="about.html" aria-current="page">About</a>
+            <a class="btn btn-small" href="cta.html">Create Your Friend</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero hero-small">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Our story</p>
+            <h1>We’re bringing back that one special friend</h1>
+            <p class="lead">
+              We all had a favorite character or imaginary friend as kids—someone we wanted to spend time with.
+              My One Special Friend brings that feeling into learning.
+            </p>
+            <div class="cta-row">
+              <a class="btn" href="cta.html">Start the adventure</a>
+              <a class="btn btn-ghost" href="for-parents.html">Safety & trust</a>
+            </div>
+          </div>
+
+          <div class="hero-card" role="img" aria-label="Illustration">
+            <div class="hero-card-inner">
+              <div class="hero-visual">
+                <img src="assets/character.svg" alt="" width="520" height="380" />
+              </div>
+              <p class="hero-caption">A companion that makes learning feel warm and fun.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Mission</h2>
+            <p>
+              Kids learn better when learning feels like play with a best friend. We’re building an AI-powered platform where kids
+              create a character and world—and that character becomes their personal tutor, storyteller, and learning companion.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card">
+              <h3>Creative first</h3>
+              <p>Kids start with imagination: their character, their world, their rules.</p>
+            </article>
+            <article class="card">
+              <h3>Learning second (but stronger)</h3>
+              <p>Once engaged, kids practice fundamentals through games, stories, and guided tutoring.</p>
+            </article>
+            <article class="card">
+              <h3>Trust always</h3>
+              <p>Built with safety, boundaries, and parent-friendly transparency.</p>
+            </article>
+            <article class="card">
+              <h3>Made for real life</h3>
+              <p>Short sessions. Clear progress. Support for parents, teachers, and schools.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Powered by adaptive AI</h2>
+            <p>
+              The AI helps the character stay consistent and adapt explanations to your child’s learning style—so help feels friendly
+              and understandable.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>In plain words</h3>
+            <p class="muted">
+              Your child’s friend can:
+              talk with personality, guide homework with hints, explain concepts with examples, and turn practice into playful quests.
+            </p>
+          </div>
+
+          <div class="cta-panel" style="margin-top: 14px">
+            <div>
+              <h2>Want to build with us?</h2>
+              <p class="lead">Parents, teachers, and investors: we’d love to talk.</p>
+            </div>
+            <div class="cta-row" style="justify-content: flex-end">
+              <a class="btn" href="cta.html">Join the Waitlist</a>
+              <a class="btn btn-ghost" href="mailto:hello@example.com">Contact</a>
+            </div>
+          </div>
+
+          <footer class="footer">
+            <p>© <span id="year"></span> My One Special Friend</p>
+            <div class="footer-links">
+              <a href="index.html">Home</a>
+              <a href="how-it-works.html">How It Works</a>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="background.js"></script>
+    <script src="waitlist-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

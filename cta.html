@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Start — My One Special Friend</title>
+    <meta name="description" content="Start your child’s learning adventure today. Create your friend or join the waitlist." />
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <canvas class="bg-canvas" id="bg" aria-hidden="true"></canvas>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="My One Special Friend">
+          <img class="brand-mark" src="assets/logo.svg" alt="" width="28" height="28" />
+          <span class="brand-name">My One Special Friend</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="nav-toggle-bars" aria-hidden="true"></span>
+          </button>
+
+          <div class="nav-links" id="nav-links" data-nav-links>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="for-kids.html">For Kids</a>
+            <a href="for-parents.html">For Parents</a>
+            <a href="about.html">About</a>
+            <a class="btn btn-small" href="cta.html" aria-current="page">Create Your Friend</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero hero-small">
+        <div class="container">
+          <div class="section-head" style="margin-bottom: 0">
+            <h1>Start your child’s learning adventure today</h1>
+            <p class="lead">
+              Create a magical friend and world—or join the waitlist to follow our launch.
+            </p>
+          </div>
+
+          <div class="cta-grid">
+            <section class="card">
+              <h2>Create Your Friend</h2>
+              <p class="muted">
+                Try the live prototype on the homepage: pick a dragon, pirate, magical cat, or space robot—or create your own.
+              </p>
+              <div class="cta-row">
+                <a class="btn" href="index.html#how">Create Your Friend</a>
+                <a class="btn btn-ghost" href="for-parents.html">Parents: safety</a>
+              </div>
+            </section>
+
+            <section class="card">
+              <h2>Join the Waitlist</h2>
+              <p class="muted">Get updates for parents, teachers, and investors.</p>
+
+              <form class="form" id="waitlist-form">
+                <div class="hp-field" aria-hidden="true">
+                  <label for="website">Website</label>
+                  <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+                </div>
+                <input type="hidden" name="startedAt" value="" />
+                <label class="sr-only" for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+                <button class="btn" type="submit">Join</button>
+                <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+              </form>
+
+              <p class="disclaimer">
+                This site can submit to a real waitlist endpoint (configured in <code>waitlist-config.js</code>). If it’s not
+                configured yet, it falls back to opening your email app.
+              </p>
+            </section>
+          </div>
+
+          <footer class="footer" style="margin-top: 22px">
+            <p>© <span id="year"></span> My One Special Friend</p>
+            <div class="footer-links">
+              <a href="index.html">Home</a>
+              <a href="how-it-works.html">How It Works</a>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="background.js"></script>
+    <script src="waitlist-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

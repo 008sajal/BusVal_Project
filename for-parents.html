@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>For Parents — My One Special Friend</title>
+    <meta
+      name="description"
+      content="A safe, creative AI-powered learning companion for kids—built with age-appropriate design, parent visibility, and trust."
+    />
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <canvas class="bg-canvas" id="bg" aria-hidden="true"></canvas>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="My One Special Friend">
+          <img class="brand-mark" src="assets/logo.svg" alt="" width="28" height="28" />
+          <span class="brand-name">My One Special Friend</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="nav-toggle-bars" aria-hidden="true"></span>
+          </button>
+
+          <div class="nav-links" id="nav-links" data-nav-links>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="for-kids.html">For Kids</a>
+            <a href="for-parents.html" aria-current="page">For Parents</a>
+            <a href="about.html">About</a>
+            <a class="btn btn-small" href="cta.html">Create Your Friend</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero hero-small">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Built for trust</p>
+            <h1>Safe, motivating learning—without the battles</h1>
+            <p class="lead">
+              Kids learn better when learning feels like play with a best friend. We combine personalization with structured,
+              age-appropriate learning.
+            </p>
+            <div class="cta-row">
+              <a class="btn" href="cta.html">Join the Waitlist</a>
+              <a class="btn btn-ghost" href="how-it-works.html">See how it works</a>
+            </div>
+          </div>
+
+          <div class="hero-card" role="img" aria-label="Parent-friendly overview">
+            <div class="hero-card-inner">
+              <div class="grid-2">
+                <div class="card">
+                  <h3>Motivation</h3>
+                  <p>Personal characters keep kids engaged.</p>
+                </div>
+                <div class="card">
+                  <h3>Structure</h3>
+                  <p>Clear topics and progression.</p>
+                </div>
+                <div class="card">
+                  <h3>Safety</h3>
+                  <p>Age-appropriate boundaries.</p>
+                </div>
+                <div class="card">
+                  <h3>Visibility</h3>
+                  <p>Progress and reports for adults.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>How the AI helps learning</h2>
+            <p>
+              The AI adapts to your child’s interests and learning style—so explanations are easier to understand and practice feels
+              less frustrating.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card">
+              <h3>Guidance over answers</h3>
+              <p>Hints, examples, and step-by-step reasoning to build understanding.</p>
+            </article>
+            <article class="card">
+              <h3>Personalized motivation</h3>
+              <p>Kids return because it feels like spending time with their own character in their own world.</p>
+            </article>
+            <article class="card">
+              <h3>Practice that feels like play</h3>
+              <p>Mini-games and stories reinforce core skills: math, reading, science, history.</p>
+            </article>
+            <article class="card">
+              <h3>Progress tracking</h3>
+              <p>Clear growth over time, with summaries that parents and teachers can understand.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Safety & child-friendly AI</h2>
+            <p>We treat safety as a core product requirement, not a checkbox.</p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <h3>Age-appropriate design</h3>
+              <p>Kid-friendly language, no adult content, and gentle feedback.</p>
+            </article>
+            <article class="card">
+              <h3>Privacy by default</h3>
+              <p>Minimize data collection and keep transparency for parents.</p>
+            </article>
+            <article class="card">
+              <h3>Clear boundaries</h3>
+              <p>The companion is a learning guide—focused on school topics and support.</p>
+            </article>
+          </div>
+
+          <div class="card" style="margin-top: 14px">
+            <h3>For schools & teachers</h3>
+            <p class="muted">
+              We’re designing for classrooms too: structured content, clear objectives, and reporting that supports teaching.
+            </p>
+          </div>
+
+          <div class="cta-panel" style="margin-top: 14px">
+            <div>
+              <h2>Start your child’s learning adventure</h2>
+              <p class="lead">Create a character and try a mini-lesson today.</p>
+            </div>
+            <div class="cta-row" style="justify-content: flex-end">
+              <a class="btn" href="cta.html">Create Your Friend</a>
+              <a class="btn btn-ghost" href="index.html#how">Try the demo</a>
+            </div>
+          </div>
+
+          <footer class="footer">
+            <p>© <span id="year"></span> My One Special Friend</p>
+            <div class="footer-links">
+              <a href="index.html">Home</a>
+              <a href="about.html">About</a>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="background.js"></script>
+    <script src="waitlist-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

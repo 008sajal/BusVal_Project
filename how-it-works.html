@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How It Works — My One Special Friend</title>
+    <meta
+      name="description"
+      content="Create a character. Choose a world. Learn through play with a safe, friendly AI companion."
+    />
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <canvas class="bg-canvas" id="bg" aria-hidden="true"></canvas>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="My One Special Friend">
+          <img class="brand-mark" src="assets/logo.svg" alt="" width="28" height="28" />
+          <span class="brand-name">My One Special Friend</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="nav-toggle-bars" aria-hidden="true"></span>
+          </button>
+
+          <div class="nav-links" id="nav-links" data-nav-links>
+            <a href="how-it-works.html" aria-current="page">How It Works</a>
+            <a href="for-kids.html">For Kids</a>
+            <a href="for-parents.html">For Parents</a>
+            <a href="about.html">About</a>
+            <a class="btn btn-small" href="cta.html">Create Your Friend</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero hero-small">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Simple. Magical. Kid-friendly.</p>
+            <h1>How it works</h1>
+            <p class="lead">
+              Three steps: create your character, choose a world, and learn through play—guided by a friendly AI companion.
+            </p>
+            <div class="cta-row">
+              <a class="btn" href="cta.html">Create Your Friend</a>
+              <a class="btn btn-ghost" href="index.html#how">Try the demo</a>
+            </div>
+          </div>
+
+          <div class="hero-card" role="img" aria-label="Illustration of a magical world">
+            <div class="hero-card-inner">
+              <div class="hero-visual">
+                <img src="assets/character.svg" alt="" width="520" height="380" />
+              </div>
+              <p class="hero-caption">Learning feels like playing in your favorite story.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>The flow</h2>
+            <p>Friendly language. Clear steps. Designed for kids and trusted by parents and schools.</p>
+          </div>
+
+          <ol class="steps steps-3">
+            <li class="step">
+              <div class="step-num" aria-hidden="true">1</div>
+              <div>
+                <h3>Create your character</h3>
+                <p>
+                  Pick a dragon, animal, robot, fairy—or invent something brand new. Choose a name, personality, and catchphrase.
+                </p>
+                <p class="muted">Example: “Ember the Dragon — brave, funny, and energetic.”</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="step-num" aria-hidden="true">2</div>
+              <div>
+                <h3>Choose a world</h3>
+                <p>
+                  Where does your friend live? Space station classroom, underwater city, forest, castle, cozy library… you decide.
+                </p>
+                <p class="muted">The UI and lessons match the world’s vibe.</p>
+              </div>
+            </li>
+            <li class="step">
+              <div class="step-num" aria-hidden="true">3</div>
+              <div>
+                <h3>Learn through play</h3>
+                <p>
+                  Math, reading, science, history—taught through mini-games, stories, puzzles, and guided chat.
+                </p>
+                <p class="muted">Your friend helps with hints, examples, and encouragement.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>What makes it special</h2>
+            <p>A learning platform that adapts to your child—without losing the magic.</p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card">
+              <h3>Personality that feels real</h3>
+              <p>The companion talks like the character (gentle, funny, brave) and stays consistent.</p>
+            </article>
+            <article class="card">
+              <h3>Learning, not shortcuts</h3>
+              <p>Designed to guide kids to understanding with hints and explanations—not just answers.</p>
+            </article>
+            <article class="card">
+              <h3>Safe by design</h3>
+              <p>Age-appropriate boundaries, parent visibility, and privacy-by-default principles.</p>
+            </article>
+            <article class="card">
+              <h3>Made for schools too</h3>
+              <p>Clear objectives, structured topics, and progress reporting for teachers and parents.</p>
+            </article>
+          </div>
+
+          <div class="cta-panel" style="margin-top: 14px">
+            <div>
+              <h2>Ready to start an adventure?</h2>
+              <p class="lead">Create a friend in minutes and try a mini-lesson.</p>
+            </div>
+            <div class="cta-row" style="justify-content: flex-end">
+              <a class="btn" href="cta.html">Create Your Friend</a>
+              <a class="btn btn-ghost" href="for-parents.html">See safety & trust</a>
+            </div>
+          </div>
+
+          <footer class="footer">
+            <p>© <span id="year"></span> My One Special Friend</p>
+            <div class="footer-links">
+              <a href="index.html">Home</a>
+              <a href="cta.html">Join the Waitlist</a>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="background.js"></script>
+    <script src="waitlist-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
